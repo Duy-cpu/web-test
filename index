@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="refresh" content="0; url=./pages/" />
+    <title>Đang chuyển hướng...</title>
+    <script>
+      window.location.replace("./pages/");
+    </script>
+  </head>
+  <body>
+    <p>Đang chuyển hướng... <a href="./pages/">Bấm vào đây nếu trình duyệt không tự mở</a>.</p>
+  </body>
+</html>
