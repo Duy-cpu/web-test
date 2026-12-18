@@ -1,0 +1,351 @@
+* {
+  margin: 0;
+  box-sizing: border-box;
+}
+
+.container {
+  width: 1200px;
+  margin: auto;
+}
+
+/* HEADER */
+#header {
+  background-color: rgb(34, 34, 34);
+  border-bottom: solid 3px rgb(78, 78, 78);
+  height: 112px;
+  display: flex;
+  align-items: center;
+}
+
+#header .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav-bar a {
+  color: white;
+  text-decoration: none;
+  margin-left: 4px;
+  padding: 0 10px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.nav-bar a:hover {
+  color: rgb(240, 39, 87);
+}
+
+/* MAIN */
+.highlight {
+  color: rgb(240, 39, 87);
+}
+
+#main .container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+}
+
+#main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 0;
+  /* background-color: rgb(245, 246, 250); */
+  background-image: url("https://demo2.pavothemes.com/technocy/wp-content/uploads/2021/07/Contact.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 100vh;
+}
+
+#login-form {
+  width: 420px;
+  border-radius: 10px;
+  color: black;
+  padding: 48px 40px;
+  background-color: #ffffff;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  border: solid 1px rgb(230, 230, 230);
+}
+
+#login-form h2 {
+  text-align: center;
+  margin-bottom: 32px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 26px;
+}
+
+#login-form h2 span {
+  color: rgb(240, 39, 87);
+}
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 18px;
+}
+
+.input-group label {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 14px;
+  color: rgb(51, 51, 51);
+  font-weight: 600;
+}
+
+.input-group input {
+  height: 42px;
+  border-radius: 6px;
+  border: solid 1px rgb(220, 220, 220);
+  color: rgb(30, 30, 30);
+  padding: 0px 14px;
+  font-size: 14px;
+  background-color: #fff;
+  transition: border-color 0.2s ease;
+}
+
+.input-group input::placeholder {
+  color: rgb(170, 170, 170);
+}
+
+.input-group input:focus {
+  outline: none;
+  border-color: rgb(240, 39, 87);
+  box-shadow: 0 0 0 3px rgba(240, 39, 87, 0.12);
+}
+
+.login-btn {
+  width: 100%;
+  background-color: rgb(240, 39, 87);
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 12px 20px;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  margin-top: 6px;
+  margin-bottom: 16px;
+  transition: background-color 0.2s ease;
+}
+
+.login-btn:hover {
+  background-color: rgb(210, 30, 75);
+}
+
+.nav {
+  text-align: center;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 14px;
+  color: rgb(51, 51, 51);
+}
+
+.nav a {
+  color: rgb(240, 39, 87);
+  text-decoration: none;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* register form: single "agree to terms" row instead of remember/forget split */
+.remember-forget {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  margin-bottom: 20px;
+  font-size: 14px;
+}
+
+.remember {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.remember label {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 14px;
+  color: rgb(51, 51, 51);
+}
+
+.forget a {
+  text-decoration: none;
+  color: rgb(240, 39, 87);
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 14px;
+}
+
+.fullname-error,
+.email-error,
+.password-error,
+.confirm-password-error,
+.terms-error {
+  font-family: Arial, Helvetica, sans-serif;
+  color: rgb(240, 39, 87);
+  font-size: 12px;
+}
+
+/*FOOTER*/
+
+#footer {
+  background-color: white;
+  border-top: solid 6px rgb(240, 39, 87);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.footer-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 60px 0 40px;
+}
+
+.footer-col {
+  display: flex;
+  flex-direction: column;
+}
+
+.footer-col h4 {
+  font-size: 16px;
+  font-weight: 700;
+  color: rgb(20, 20, 20);
+  margin-bottom: 20px;
+  text-transform: uppercase;
+}
+
+.footer-col a {
+  color: rgb(102, 102, 102);
+  text-decoration: none;
+  margin-bottom: 12px;
+  font-size: 15px;
+}
+
+.footer-col a:hover {
+  color: rgb(240, 39, 87);
+}
+
+.footer-phone {
+  font-size: 20px;
+  font-weight: 700;
+  color: rgb(20, 20, 20);
+  margin-bottom: 4px;
+}
+
+.footer-hours {
+  color: rgb(153, 153, 153);
+  font-size: 14px;
+  margin-bottom: 16px;
+}
+
+.footer-email {
+  color: rgb(20, 20, 20);
+  text-decoration: none;
+  border-bottom: solid 1px rgb(240, 39, 87);
+  display: inline-block;
+  width: fit-content;
+  margin-bottom: 16px;
+}
+
+.footer-address {
+  color: rgb(102, 102, 102);
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.footer-divider {
+  border-top: solid 1px rgb(221, 221, 221);
+}
+
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 139px;
+}
+
+#cpn {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+#cpn span {
+  color: rgb(240, 39, 87);
+}
+
+.nav-bar-footer a {
+  color: rgb(102, 102, 102);
+  text-decoration: none;
+  margin-left: 4px;
+  padding: 0 10px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.nav-bar-footer a:hover {
+  color: rgb(240, 39, 87);
+}
+
+.footer-newsletter {
+  text-align: center;
+  padding: 60px 0 40px;
+  position: relative;
+}
+
+.footer-newsletter h3 {
+  font-size: 26px;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+  color: rgb(20, 20, 20);
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+
+.footer-newsletter p {
+  color: rgb(102, 102, 102);
+  font-size: 16px;
+  margin-bottom: 28px;
+}
+
+.newsletter-form {
+  display: flex;
+  justify-content: center;
+  gap: 0;
+  max-width: 600px;
+  margin: 0 auto;
+  height: 40px;
+}
+
+.newsletter-form input[type="email"] {
+  flex: 1;
+  border: solid 1px rgb(221, 221, 221);
+  border-right: none;
+  padding: 0 20px;
+  font-size: 15px;
+  outline: none;
+  background: #fff;
+}
+
+.newsletter-form input[type="email"]::placeholder {
+  color: rgb(51, 51, 51);
+}
+
+.newsletter-form button {
+  background-color: rgb(240, 39, 87);
+  color: #fff;
+  border: none;
+  padding: 0 28px;
+  font-weight: 700;
+  font-size: 15px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: background-color 0.2s ease;
+}
+
+.newsletter-form button:hover {
+  background-color: rgb(210, 30, 75);
+}
+
+.newsletter-form .arrow {
+  font-weight: 700;
+}

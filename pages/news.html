@@ -1,0 +1,343 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="../assets/css/contact.css" />
+  <link rel="stylesheet" href="../assets/css/blog.css" />
+  <link rel="stylesheet" href="../assets/css/responsive.css" />
+  <title>News - Mixinocy</title>
+  <meta name="description" content="News - latest tech news, deals and guides from Technocy." />
+</head>
+
+<body>
+  <!--HEADER-->
+  <header id="header">
+    <div class="container">
+      <a href="../pages/index.html">
+        <img src="../assets/images/mixinocy_white_169x28.png" alt="technocy" />
+      </a>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" />
+      <label for="nav-toggle" class="nav-toggle-btn" aria-label="Menu"><span></span></label>
+      <label for="nav-toggle" class="nav-overlay" aria-hidden="true"></label>
+      <div class="nav-bar">
+        <a href="./index.html">Home</a>
+        <a href="./about.html">About</a>
+        <a href="./shop.html">Shop</a>
+        <a href="./news.html" class="active">News</a>
+        <a href="./blog.html">Blog</a>
+        <a href="./contact.html">Contact</a>
+        <div class="nav-cart" id="nav-cart" style="display: none;">
+          <button type="button" class="nav-cart-btn" id="nav-cart-btn" aria-haspopup="true" aria-expanded="false" aria-label="Cart">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="9" cy="21" r="1" />
+              <circle cx="20" cy="21" r="1" />
+              <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6" />
+            </svg>
+            <span class="nav-cart-label">Cart</span>
+            <span class="nav-cart-count" id="nav-cart-count" style="display: none;">0</span>
+          </button>
+          <div class="nav-cart-menu" id="nav-cart-menu" style="display: none;">
+            <div class="nav-cart-items" id="nav-cart-items"></div>
+            <a href="./cart.html" class="nav-cart-view">View cart</a>
+          </div>
+        </div>
+        <a href="./logging.html" id="nav-login">Login</a>
+        <div class="nav-user" id="nav-user" style="display: none;">
+          <button type="button" class="nav-user-btn" id="nav-user-btn" aria-haspopup="true" aria-expanded="false">
+            <img src="../assets/images/avatar.png" alt="" class="nav-avatar" />
+            <span id="nav-username">User</span>
+          </button>
+          <div class="nav-user-menu" id="nav-user-menu" style="display: none;">
+            <a href="./profile.html">Profile</a>
+            <a href="./404.html">Settings</a>
+            <a href="./index.html" id="nav-logout">Logout</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!--MAIN-->
+  <main id="main">
+    <section class="page-title-bar">
+      <div class="container">
+        <h1>News</h1>
+        <div class="breadcrumbs">
+          <a href="./index.html">Home</a>
+          <span>/</span>
+          <strong>News</strong>
+        </div>
+      </div>
+    </section>
+
+    <section class="news-section">
+      <div class="container">
+        <!-- Tin nổi bật -->
+        <div class="news-hero">
+          <article class="news-lead">
+            <img src="https://demo2.pavothemes.com/technocy/wp-content/uploads/2021/07/blog-5-scaled-820x580.jpeg" alt="Technocy Black Friday sale" />
+            <div class="news-lead-body">
+              <label for="nf-deals" class="post-cate c-deals">Big Sale</label>
+              <h2>Black Friday at Technocy: up to 60% off laptops, TVs and home appliances</h2>
+              <div class="post-meta">
+                <span class="meta-date">Nov 27, 2026</span>
+                <span class="meta-author">Technocy Team</span>
+              </div>
+              <details class="read-more light">
+                <summary><span class="more-label">Read</span></summary>
+                <p>Our biggest sale of the year runs from November 27 to December 1, in store and online. Highlights include the IdeaPad 3 for $320, 20% off every air conditioner and free delivery on orders over $250. Members get early access from 8:00 AM.</p>
+              </details>
+            </div>
+          </article>
+
+          <div class="news-side">
+            <a href="./shop.html" class="news-side-item">
+              <img src="https://demo2.pavothemes.com/technocy/wp-content/uploads/2021/07/7-300x300.jpg" alt="" loading="lazy" />
+              <div>
+                <span class="post-cate c-launch">Launch</span>
+                <h3>17.3″ Core i7 touchscreen laptop now in stock</h3>
+                <div class="post-meta"><span class="meta-date">Nov 27, 2026</span></div>
+              </div>
+            </a>
+            <a href="./shop.html" class="news-side-item">
+              <img src="https://demo2.pavothemes.com/technocy/wp-content/uploads/2021/07/15-300x300.jpg" alt="" loading="lazy" />
+              <div>
+                <span class="post-cate c-deals">Deals</span>
+                <h3>Window air conditioner from just $75.68</h3>
+                <div class="post-meta"><span class="meta-date">Nov 26, 2026</span></div>
+              </div>
+            </a>
+            <a href="./shop.html" class="news-side-item">
+              <img src="https://demo2.pavothemes.com/technocy/wp-content/uploads/2021/07/18-300x300.jpg" alt="" loading="lazy" />
+              <div>
+                <span class="post-cate c-review">Review</span>
+                <h3>Compact freezer test: small size, big storage</h3>
+                <div class="post-meta"><span class="meta-date">Nov 25, 2026</span></div>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <!-- Danh sách tin + lọc theo danh mục (không cần JS) -->
+        <div class="news-toolbar">
+          <h2>Latest News</h2>
+          <div class="news-filter" role="radiogroup" aria-label="Filter news">
+            <input type="radio" name="news-filter" id="nf-all" checked />
+            <label for="nf-all">All</label>
+            <input type="radio" name="news-filter" id="nf-launch" />
+            <label for="nf-launch">Launches</label>
+            <input type="radio" name="news-filter" id="nf-deals" />
+            <label for="nf-deals">Deals</label>
+            <input type="radio" name="news-filter" id="nf-review" />
+            <label for="nf-review">Reviews</label>
+            <input type="radio" name="news-filter" id="nf-store" />
+            <label for="nf-store">Store</label>
+          </div>
+        </div>
+
+        <div class="news-grid">
+          <article class="news-card" data-cat="launch">
+            <div class="news-card-img">
+              <img src="https://demo2.pavothemes.com/technocy/wp-content/uploads/2021/07/12-300x300.jpg" alt="65″ Crystal UHD Smart TV lands at Technocy stores" loading="lazy" />
+            </div>
+            <div class="news-card-body">
+              <div class="post-meta">
+                <label for="nf-launch" class="post-cate c-launch">Launch</label>
+                <span class="meta-date">Nov 26, 2026</span>
+              </div>
+              <h3>65″ Crystal UHD Smart TV lands at Technocy stores</h3>
+              <p>The 2020 AU8000 model is now on display with 4K HDR demos running all week.</p>
+            </div>
+          </article>
+          <article class="news-card" data-cat="deals">
+            <div class="news-card-img">
+              <img src="https://demo2.pavothemes.com/technocy/wp-content/uploads/2021/07/8-300x300.jpg" alt="IdeaPad 3 drops to $320 for Black Friday weekend" loading="lazy" />
+            </div>
+            <div class="news-card-body">
+              <div class="post-meta">
+                <label for="nf-deals" class="post-cate c-deals">Deals</label>
+                <span class="meta-date">Nov 25, 2026</span>
+              </div>
+              <h3>IdeaPad 3 drops to $320 for Black Friday weekend</h3>
+              <p>Save 66% on the Core i5 / 12 GB model while stock lasts, limit two per customer.</p>
+            </div>
+          </article>
+          <article class="news-card" data-cat="review">
+            <div class="news-card-img">
+              <img src="https://demo2.pavothemes.com/technocy/wp-content/uploads/2021/07/9-300x300.jpg" alt="Review: 15.6″ FHD i5 laptop is the best value of the year" loading="lazy" />
+            </div>
+            <div class="news-card-body">
+              <div class="post-meta">
+                <label for="nf-review" class="post-cate c-review">Review</label>
+                <span class="meta-date">Nov 24, 2026</span>
+              </div>
+              <h3>Review: 15.6″ FHD i5 laptop is the best value of the year</h3>
+              <p>Fast, quiet and under $750. Battery life is average, but everything else impressed us.</p>
+            </div>
+          </article>
+          <article class="news-card" data-cat="store">
+            <div class="news-card-img cover">
+              <img src="https://demo2.pavothemes.com/technocy/wp-content/uploads/2021/07/blog-1-scaled-820x580.jpeg" alt="Thanh Hóa flagship store extends opening hours" loading="lazy" />
+            </div>
+            <div class="news-card-body">
+              <div class="post-meta">
+                <label for="nf-store" class="post-cate c-store">Store</label>
+                <span class="meta-date">Nov 22, 2026</span>
+              </div>
+              <h3>Thanh Hóa flagship store extends opening hours</h3>
+              <p>From December we are open 9:00 AM to 9:00 PM every day, including weekends.</p>
+            </div>
+          </article>
+          <article class="news-card" data-cat="launch">
+            <div class="news-card-img">
+              <img src="https://demo2.pavothemes.com/technocy/wp-content/uploads/2021/07/4-300x300.jpg" alt="New budget 4G phone with a 6.52″ screen for $17.90" loading="lazy" />
+            </div>
+            <div class="news-card-body">
+              <div class="post-meta">
+                <label for="nf-launch" class="post-cate c-launch">Launch</label>
+                <span class="meta-date">Nov 20, 2026</span>
+              </div>
+              <h3>New budget 4G phone with a 6.52″ screen for $17.90</h3>
+              <p>A simple, long-battery phone aimed at students and as a backup device.</p>
+            </div>
+          </article>
+          <article class="news-card" data-cat="deals">
+            <div class="news-card-img">
+              <img src="https://demo2.pavothemes.com/technocy/wp-content/uploads/2021/07/16-300x300.jpg" alt="20% off 12,000 BTU air conditioners this month" loading="lazy" />
+            </div>
+            <div class="news-card-body">
+              <div class="post-meta">
+                <label for="nf-deals" class="post-cate c-deals">Deals</label>
+                <span class="meta-date">Nov 18, 2026</span>
+              </div>
+              <h3>20% off 12,000 BTU air conditioners this month</h3>
+              <p>Free installation in the city centre for every air conditioner ordered before December 15.</p>
+            </div>
+          </article>
+          <article class="news-card" data-cat="review">
+            <div class="news-card-img">
+              <img src="https://demo2.pavothemes.com/technocy/wp-content/uploads/2021/07/29-300x300.jpg" alt="Desktop PC Core i5 review: quiet, compact and upgradeable" loading="lazy" />
+            </div>
+            <div class="news-card-body">
+              <div class="post-meta">
+                <label for="nf-review" class="post-cate c-review">Review</label>
+                <span class="meta-date">Nov 15, 2026</span>
+              </div>
+              <h3>Desktop PC Core i5 review: quiet, compact and upgradeable</h3>
+              <p>A sensible home-office tower with room for a graphics card later.</p>
+            </div>
+          </article>
+          <article class="news-card" data-cat="store">
+            <div class="news-card-img cover">
+              <img src="https://demo2.pavothemes.com/technocy/wp-content/uploads/2021/07/blog-6-scaled-820x580.jpeg" alt="Free laptop health check every Saturday" loading="lazy" />
+            </div>
+            <div class="news-card-body">
+              <div class="post-meta">
+                <label for="nf-store" class="post-cate c-store">Store</label>
+                <span class="meta-date">Nov 12, 2026</span>
+              </div>
+              <h3>Free laptop health check every Saturday</h3>
+              <p>Bring any laptop to the store for a free cleaning, battery test and software check.</p>
+            </div>
+          </article>
+          <article class="news-card" data-cat="deals">
+            <div class="news-card-img">
+              <img src="https://demo2.pavothemes.com/technocy/wp-content/uploads/2021/07/19-300x300.jpg" alt="Kitchen week: up to 30% off fridges and freezers" loading="lazy" />
+            </div>
+            <div class="news-card-body">
+              <div class="post-meta">
+                <label for="nf-deals" class="post-cate c-deals">Deals</label>
+                <span class="meta-date">Nov 10, 2026</span>
+              </div>
+              <h3>Kitchen week: up to 30% off fridges and freezers</h3>
+              <p>Bottom-freezer and compact models are included, with free delivery over $250.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="footer">
+    <div class="container footer-newsletter">
+      <h3>Get The Latest Deals</h3>
+      <p>Our best promotions sent to your inbox.</p>
+      <form class="newsletter-form" action="mailto:DoMixiSupport@gmail.com?subject=Subscribe%20to%20Technocy%20deals" method="post" enctype="text/plain">
+        <input type="email" name="email" placeholder="Your email address" aria-label="Your email address" required />
+        <button type="submit">
+          Subscribe <span class="arrow">&gt;</span>
+        </button>
+      </form>
+    </div>
+
+    <div class="footer-divider container"></div>
+
+    <div class="container footer-top">
+      <div class="footer-col">
+        <h4>Contact Info</h4>
+        <p class="footer-phone">+84 3667 366 67</p>
+        <p class="footer-hours">Mon To Sun : 10:00 AM To 6:00 PM</p>
+        <a href="mailto:DoMixiSupport@gmail.com" class="footer-email">DoMixiSupport@gmail.com</a>
+        <p class="footer-address">
+          36 Thanh Hóa<br />Nà ná na na, anh Độ Mixi
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Company</h4>
+        <a href="./about.html">About Us</a>
+        <a href="./404.html">Careers</a>
+        <a href="./404.html">Affiliates</a>
+        <a href="./blog.html">Blog</a>
+        <a href="./contact.html">Contact Us</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Shop</h4>
+        <a href="./shop.html">Televisions</a>
+        <a href="./shop.html">Fridges</a>
+        <a href="./shop.html">Washing Machine</a>
+        <a href="./shop.html">Fans</a>
+        <a href="./shop.html">Air Conditioners</a>
+        <a href="./shop.html">Laptops</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Help</h4>
+        <a href="./contact.html">Customer Service</a>
+        <a href="./logging.html">My Account</a>
+        <a href="./contact.html">Find a Store</a>
+        <a href="./404.html">Legal & Privacy</a>
+        <a href="./contact.html">Contact</a>
+        <a href="./404.html">Gift Card</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>My Account</h4>
+        <a href="./logging.html">My Profile</a>
+        <a href="./logging.html">My Order History</a>
+        <a href="./shop.html">My Wish List</a>
+        <a href="./contact.html">Order Tracking</a>
+      </div>
+    </div>
+
+    <div class="footer-divider container"></div>
+
+    <div class="container footer-bottom">
+      <p id="cpn">
+        © 2026 <span>Technocy</span>. Designed by <span>Duy</span>
+      </p>
+      <div class="nav-bar-footer">
+        <a href="./404.html">Privacy Policy</a>
+        <a href="./404.html">Terms & Conditions</a>
+        <a href="./404.html">Cookie</a>
+      </div>
+      <img src="https://demo2.pavothemes.com/technocy/wp-content/uploads/2021/07/Footer_01.png" alt="Accepted payment methods: Visa, Mastercard, PayPal, Amazon Pay" loading="lazy" />
+    </div>
+  </footer>
+  <script src="../assets/js/auth-nav.js"></script>
+</body>
+
+</html>

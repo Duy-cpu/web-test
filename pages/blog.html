@@ -1,0 +1,326 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="../assets/css/contact.css" />
+  <link rel="stylesheet" href="../assets/css/blog.css" />
+  <link rel="stylesheet" href="../assets/css/responsive.css" />
+  <title>Blog - Mixinocy</title>
+  <meta name="description" content="Blog - latest tech news, deals and guides from Technocy." />
+</head>
+
+<body>
+  <!--HEADER-->
+  <header id="header">
+    <div class="container">
+      <a href="../pages/index.html">
+        <img src="../assets/images/mixinocy_white_169x28.png" alt="technocy" />
+      </a>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" />
+      <label for="nav-toggle" class="nav-toggle-btn" aria-label="Menu"><span></span></label>
+      <label for="nav-toggle" class="nav-overlay" aria-hidden="true"></label>
+      <div class="nav-bar">
+        <a href="./index.html">Home</a>
+        <a href="./about.html">About</a>
+        <a href="./shop.html">Shop</a>
+        <a href="./news.html">News</a>
+        <a href="./blog.html" class="active">Blog</a>
+        <a href="./contact.html">Contact</a>
+        <div class="nav-cart" id="nav-cart" style="display: none;">
+          <button type="button" class="nav-cart-btn" id="nav-cart-btn" aria-haspopup="true" aria-expanded="false" aria-label="Cart">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="9" cy="21" r="1" />
+              <circle cx="20" cy="21" r="1" />
+              <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6" />
+            </svg>
+            <span class="nav-cart-label">Cart</span>
+            <span class="nav-cart-count" id="nav-cart-count" style="display: none;">0</span>
+          </button>
+          <div class="nav-cart-menu" id="nav-cart-menu" style="display: none;">
+            <div class="nav-cart-items" id="nav-cart-items"></div>
+            <a href="./cart.html" class="nav-cart-view">View cart</a>
+          </div>
+        </div>
+        <a href="./logging.html" id="nav-login">Login</a>
+        <div class="nav-user" id="nav-user" style="display: none;">
+          <button type="button" class="nav-user-btn" id="nav-user-btn" aria-haspopup="true" aria-expanded="false">
+            <img src="../assets/images/avatar.png" alt="" class="nav-avatar" />
+            <span id="nav-username">User</span>
+          </button>
+          <div class="nav-user-menu" id="nav-user-menu" style="display: none;">
+            <a href="./profile.html">Profile</a>
+            <a href="./404.html">Settings</a>
+            <a href="./index.html" id="nav-logout">Logout</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!--MAIN-->
+  <main id="main">
+    <section class="page-title-bar">
+      <div class="container">
+        <h1>Blog</h1>
+        <div class="breadcrumbs">
+          <a href="./index.html">Home</a>
+          <span>/</span>
+          <strong>Blog</strong>
+        </div>
+      </div>
+    </section>
+
+    <section class="blog-section">
+      <div class="container blog-layout">
+        <!-- Lọc theo danh mục: chỉ CSS (radio + :has), không cần JS -->
+        <input type="radio" name="blog-cat" id="bc-all" class="blog-cat-radio" checked />
+        <input type="radio" name="blog-cat" id="bc-electronics" class="blog-cat-radio" />
+        <input type="radio" name="blog-cat" id="bc-guides" class="blog-cat-radio" />
+        <input type="radio" name="blog-cat" id="bc-lifestyle" class="blog-cat-radio" />
+        <input type="radio" name="blog-cat" id="bc-technology" class="blog-cat-radio" />
+        <div class="blog-grid">
+          <article class="blog-card featured" id="post-1" data-cat="lifestyle">
+            <div class="blog-thumb">
+              <img src="https://demo2.pavothemes.com/technocy/wp-content/uploads/2021/07/blog-5-scaled-820x580.jpeg" alt="Office rental agency or direct? Which is best when renting an office in London?" loading="lazy" />
+              <label for="bc-lifestyle" class="post-cate">Lifestyle</label>
+            </div>
+            <div class="blog-body">
+              <div class="post-meta">
+                <span class="meta-date">August 18, 2021</span>
+                <span class="meta-author">Duy</span>
+                <span class="meta-read">5 min read</span>
+              </div>
+              <h2>Office rental agency or direct? Which is best when renting an office in London?</h2>
+              <p>Choosing between an agency and renting directly can save you weeks of searching, or cost you thousands. Here is what we learned setting up our own office.</p>
+              <details class="read-more">
+                <summary><span class="more-label">Read</span></summary>
+                <p>Agencies give you access to more listings and handle negotiations, but they add fees and can push you toward properties that suit their commission. Going direct is cheaper and faster when you already know the area. Our advice: use an agency for the shortlist, then visit and negotiate the final two options yourself, and always ask for a break clause after the first year.</p>
+              </details>
+            </div>
+          </article>
+          <article class="blog-card" id="post-2" data-cat="electronics">
+            <div class="blog-thumb">
+              <img src="https://demo2.pavothemes.com/technocy/wp-content/uploads/2021/07/blog-1-scaled-820x580.jpeg" alt="Lotus Electronics opens three new smart-home showrooms" loading="lazy" />
+              <label for="bc-electronics" class="post-cate">Electronics</label>
+            </div>
+            <div class="blog-body">
+              <div class="post-meta">
+                <span class="meta-date">August 12, 2021</span>
+                <span class="meta-author">Duy</span>
+                <span class="meta-read">4 min read</span>
+              </div>
+              <h2>Lotus Electronics opens three new smart-home showrooms</h2>
+              <p>Try voice assistants, smart lights and robot vacuums side by side before you buy.</p>
+              <details class="read-more">
+                <summary><span class="more-label">Read</span></summary>
+                <p>Each showroom is laid out like a real apartment, so you can see how smart speakers, lighting scenes and security cameras work together. Staff can also help you set up your devices at home after purchase.</p>
+              </details>
+            </div>
+          </article>
+          <article class="blog-card" id="post-3" data-cat="lifestyle">
+            <div class="blog-thumb">
+              <img src="https://demo2.pavothemes.com/technocy/wp-content/uploads/2021/07/blog-6-scaled-820x580.jpeg" alt="We invite you to these wonderful wine tasting evenings" loading="lazy" />
+              <label for="bc-lifestyle" class="post-cate">Lifestyle</label>
+            </div>
+            <div class="blog-body">
+              <div class="post-meta">
+                <span class="meta-date">August 5, 2021</span>
+                <span class="meta-author">Mixi</span>
+                <span class="meta-read">6 min read</span>
+              </div>
+              <h2>We invite you to these wonderful wine tasting evenings</h2>
+              <p>A cosy series of evenings with music, good food and a chance to meet the Technocy team.</p>
+              <details class="read-more">
+                <summary><span class="more-label">Read</span></summary>
+                <p>Every Friday this month we are hosting small tasting evenings at our store. Seats are limited to 20 guests per evening, so register early at the counter or by phone. Non-alcoholic options are available for everyone.</p>
+              </details>
+            </div>
+          </article>
+          <article class="blog-card" id="post-4" data-cat="technology">
+            <div class="blog-thumb">
+              <img src="https://demo2.pavothemes.com/technocy/wp-content/uploads/2021/07/blog-3-scaled-820x580.jpeg" alt="5 laptop habits that make your battery last twice as long" loading="lazy" />
+              <label for="bc-technology" class="post-cate">Technology</label>
+            </div>
+            <div class="blog-body">
+              <div class="post-meta">
+                <span class="meta-date">July 29, 2021</span>
+                <span class="meta-author">Duy</span>
+                <span class="meta-read">3 min read</span>
+              </div>
+              <h2>5 laptop habits that make your battery last twice as long</h2>
+              <p>Small settings changes that keep your laptop running longer between charges.</p>
+              <details class="read-more">
+                <summary><span class="more-label">Read</span></summary>
+                <p>Lower screen brightness to 60%, turn on battery saver below 30%, close browser tabs you are not using, keep the charge between 20% and 80% when possible, and update your drivers: manufacturers often ship power improvements quietly.</p>
+              </details>
+            </div>
+          </article>
+          <article class="blog-card" id="post-5" data-cat="guides">
+            <div class="blog-thumb">
+              <img src="https://demo2.pavothemes.com/technocy/wp-content/uploads/2021/07/blog-4-scaled-820x580.jpeg" alt="How to choose the right air conditioner for your room size" loading="lazy" />
+              <label for="bc-guides" class="post-cate">Guides</label>
+            </div>
+            <div class="blog-body">
+              <div class="post-meta">
+                <span class="meta-date">July 21, 2021</span>
+                <span class="meta-author">Mixi</span>
+                <span class="meta-read">7 min read</span>
+              </div>
+              <h2>How to choose the right air conditioner for your room size</h2>
+              <p>BTU, inverter or not, noise levels: a simple guide before you buy.</p>
+              <details class="read-more">
+                <summary><span class="more-label">Read</span></summary>
+                <p>As a rule of thumb, a room of 15 m² needs about 9,000 BTU, 20 to 25 m² needs 12,000 BTU, and larger rooms need 18,000 BTU or more. Inverter models cost more upfront but use up to 40% less electricity. Check the indoor noise level: under 30 dB is quiet enough for a bedroom.</p>
+              </details>
+            </div>
+          </article>
+          <article class="blog-card" id="post-6" data-cat="technology">
+            <div class="blog-thumb">
+              <img src="https://demo2.pavothemes.com/technocy/wp-content/uploads/2021/07/8-300x300.jpg" alt="Student laptop buying guide: what really matters" loading="lazy" class="contain" />
+              <label for="bc-technology" class="post-cate">Technology</label>
+            </div>
+            <div class="blog-body">
+              <div class="post-meta">
+                <span class="meta-date">July 14, 2021</span>
+                <span class="meta-author">Duy</span>
+                <span class="meta-read">4 min read</span>
+              </div>
+              <h2>Student laptop buying guide: what really matters</h2>
+              <p>Processor, RAM, weight and battery: what to prioritise on a student budget.</p>
+              <details class="read-more">
+                <summary><span class="more-label">Read</span></summary>
+                <p>For most students an Intel Core i5 or Ryzen 5 with 8 GB of RAM and an SSD is the sweet spot. Spend extra on battery life and weight rather than graphics unless you study design or engineering. A good warranty is worth more than a slightly faster chip.</p>
+              </details>
+            </div>
+          </article>
+        </div>
+
+        <aside class="blog-sidebar">
+
+          <div class="widget">
+            <h3>Categories</h3>
+            <ul class="widget-cats">
+              <li><label for="bc-all">All posts <span>(6)</span></label></li>
+              <li><label for="bc-electronics">Electronics <span>(1)</span></label></li>
+              <li><label for="bc-guides">Guides <span>(1)</span></label></li>
+              <li><label for="bc-lifestyle">Lifestyle <span>(2)</span></label></li>
+              <li><label for="bc-technology">Technology <span>(2)</span></label></li>
+            </ul>
+          </div>
+
+          <div class="widget">
+            <h3>Recent Posts</h3>
+            <a href="#post-1" class="recent-post">
+              <img src="https://demo2.pavothemes.com/technocy/wp-content/uploads/2021/07/blog-5-scaled-820x580.jpeg" alt="" loading="lazy" />
+              <span><strong>Office rental agency or direct? Which is best wh…</strong><small>August 18, 2021</small></span>
+            </a>
+            <a href="#post-2" class="recent-post">
+              <img src="https://demo2.pavothemes.com/technocy/wp-content/uploads/2021/07/blog-1-scaled-820x580.jpeg" alt="" loading="lazy" />
+              <span><strong>Lotus Electronics opens three new smart-home sho…</strong><small>August 12, 2021</small></span>
+            </a>
+            <a href="#post-3" class="recent-post">
+              <img src="https://demo2.pavothemes.com/technocy/wp-content/uploads/2021/07/blog-6-scaled-820x580.jpeg" alt="" loading="lazy" />
+              <span><strong>We invite you to these wonderful wine tasting ev…</strong><small>August 5, 2021</small></span>
+            </a>
+          </div>
+
+          <div class="widget">
+            <h3>Tags</h3>
+            <div class="tag-cloud">
+              <span>Laptop</span>
+              <span>Smart home</span>
+              <span>Air conditioner</span>
+              <span>Battery</span>
+              <span>Guide</span>
+              <span>Events</span>
+              <span>Office</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer id="footer">
+    <div class="container footer-newsletter">
+      <h3>Get The Latest Deals</h3>
+      <p>Our best promotions sent to your inbox.</p>
+      <form class="newsletter-form" action="mailto:DoMixiSupport@gmail.com?subject=Subscribe%20to%20Technocy%20deals" method="post" enctype="text/plain">
+        <input type="email" name="email" placeholder="Your email address" aria-label="Your email address" required />
+        <button type="submit">
+          Subscribe <span class="arrow">&gt;</span>
+        </button>
+      </form>
+    </div>
+
+    <div class="footer-divider container"></div>
+
+    <div class="container footer-top">
+      <div class="footer-col">
+        <h4>Contact Info</h4>
+        <p class="footer-phone">+84 3667 366 67</p>
+        <p class="footer-hours">Mon To Sun : 10:00 AM To 6:00 PM</p>
+        <a href="mailto:DoMixiSupport@gmail.com" class="footer-email">DoMixiSupport@gmail.com</a>
+        <p class="footer-address">
+          36 Thanh Hóa<br />Nà ná na na, anh Độ Mixi
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Company</h4>
+        <a href="./about.html">About Us</a>
+        <a href="./404.html">Careers</a>
+        <a href="./404.html">Affiliates</a>
+        <a href="./blog.html">Blog</a>
+        <a href="./contact.html">Contact Us</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Shop</h4>
+        <a href="./shop.html">Televisions</a>
+        <a href="./shop.html">Fridges</a>
+        <a href="./shop.html">Washing Machine</a>
+        <a href="./shop.html">Fans</a>
+        <a href="./shop.html">Air Conditioners</a>
+        <a href="./shop.html">Laptops</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Help</h4>
+        <a href="./contact.html">Customer Service</a>
+        <a href="./logging.html">My Account</a>
+        <a href="./contact.html">Find a Store</a>
+        <a href="./404.html">Legal & Privacy</a>
+        <a href="./contact.html">Contact</a>
+        <a href="./404.html">Gift Card</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>My Account</h4>
+        <a href="./logging.html">My Profile</a>
+        <a href="./logging.html">My Order History</a>
+        <a href="./shop.html">My Wish List</a>
+        <a href="./contact.html">Order Tracking</a>
+      </div>
+    </div>
+
+    <div class="footer-divider container"></div>
+
+    <div class="container footer-bottom">
+      <p id="cpn">
+        © 2026 <span>Technocy</span>. Designed by <span>Duy</span>
+      </p>
+      <div class="nav-bar-footer">
+        <a href="./404.html">Privacy Policy</a>
+        <a href="./404.html">Terms & Conditions</a>
+        <a href="./404.html">Cookie</a>
+      </div>
+      <img src="https://demo2.pavothemes.com/technocy/wp-content/uploads/2021/07/Footer_01.png" alt="Accepted payment methods: Visa, Mastercard, PayPal, Amazon Pay" loading="lazy" />
+    </div>
+  </footer>
+  <script src="../assets/js/auth-nav.js"></script>
+</body>
+
+</html>

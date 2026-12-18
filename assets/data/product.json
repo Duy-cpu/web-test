@@ -1,0 +1,203 @@
+{
+    "product_list": [
+        {
+            "name": "Speak 710 Portable Speaker for Music and Calls",
+            "brand": "JBL",
+            "price": 904.21,
+            "reviews": 5,
+            "star_rating": 4,
+            "sales": true,
+            "discount": 0.52,
+            "availability": true,
+            "tag": [
+                "Accessories",
+                "Computer & Gaming"
+            ],
+            "image": "https://demo2.pavothemes.com/technocy/wp-content/uploads/2021/07/30-768x768.jpg",
+            "description": "The JBL Speak 710 is a portable Bluetooth speaker that delivers powerful sound and deep bass. It features a built-in microphone for hands-free calls and voice assistant access. With its long battery life and durable design, it's perfect for on-the-go music and calls.",
+            "id": 1
+        },
+        {
+            "name": "Rustic Granite Gloves Robot Vacuum Cleaner",
+            "brand": "Xiaomi",
+            "price": 336.51,
+            "reviews": 5,
+            "star_rating": 5,
+            "sales": false,
+            "discount": 1,
+            "availability": true,
+            "tag": [
+                "Accessories",
+                "Home Appliances"
+            ],
+            "image": "https://demo2.pavothemes.com/technocy/wp-content/uploads/2021/07/32.jpg",
+            "description": "This robot vacuum cleans your floors automatically with strong suction and smart navigation. It moves around furniture, avoids stairs, and returns to its dock to recharge, keeping your home tidy with almost no effort.",
+            "id": 2
+        },
+        {
+            "name": "Blender Combo with Single Serve Cups",
+            "brand": "Ninja",
+            "price": 788.31,
+            "reviews": 5,
+            "star_rating": 5,
+            "sales": false,
+            "discount": 1,
+            "availability": true,
+            "tag": [
+                "Home Appliances"
+            ],
+            "image": "https://demo2.pavothemes.com/technocy/wp-content/uploads/2021/07/28.jpg",
+            "description": "A full-size blender paired with single-serve cups, so you can make large batches of smoothies or a quick drink to take with you. Its powerful motor crushes ice and frozen fruit easily.",
+            "id": 3
+        },
+        {
+            "name": "Foot Portable Mini Washing Machine, Compact Twin Tub",
+            "brand": "LG",
+            "price": 985.52,
+            "reviews": 5,
+            "star_rating": 5,
+            "sales": false,
+            "discount": 1,
+            "availability": true,
+            "tag": [
+                "Washing Machines"
+            ],
+            "image": "https://demo2.pavothemes.com/technocy/wp-content/uploads/2021/07/22.jpg",
+            "description": "A compact, portable washing machine designed for small apartments, dorms, and travel. It washes and spins small loads quickly while using little water and power.",
+            "id": 4
+        },
+        {
+            "name": "5G Unlocked Cell Phone 6.6” Prism Dot Black 128GB",
+            "brand": "Google",
+            "price": 762.04,
+            "reviews": 5,
+            "star_rating": 4,
+            "sales": true,
+            "discount": 0.26,
+            "availability": true,
+            "tag": [
+                "Mobiles",
+                "Tablets"
+            ],
+            "image": "https://demo2.pavothemes.com/technocy/wp-content/uploads/2021/07/2.jpg",
+            "description": "An unlocked 5G smartphone with a large 6.6-inch display in Prism Dot Black. It offers fast connectivity, a capable camera system, and all-day battery life on any carrier.",
+            "id": 5
+        },
+        {
+            "name": "Wireless Bluetooth Speaker for Softphones",
+            "brand": "JBL",
+            "price": 551.65,
+            "reviews": 5,
+            "star_rating": 4,
+            "sales": false,
+            "discount": 1,
+            "availability": true,
+            "tag": [
+                "Accessories"
+            ],
+            "image": "https://demo2.pavothemes.com/technocy/wp-content/uploads/2021/07/31-768x768.jpg",
+            "description": "A wireless Bluetooth speaker built for softphone calls and music. It gives clear voice pickup, rich sound, and pairs quickly with phones, tablets, and laptops.",
+            "id": 6
+        },
+        {
+            "name": "Vitamix A3500 Brushed Stainless Blender",
+            "brand": "Vitamix",
+            "price": 4.11,
+            "reviews": 5,
+            "star_rating": 5,
+            "sales": true,
+            "discount": 1,
+            "availability": true,
+            "tag": [
+                "Home Appliances"
+            ],
+            "image": "https://demo2.pavothemes.com/technocy/wp-content/uploads/2021/07/27.jpg",
+            "description": "The Vitamix A3500 is a premium blender with a brushed stainless finish, programmable settings, and a touchscreen control panel. It handles smoothies, soups, nut butters, and frozen desserts with ease.",
+            "id": 7
+        },
+        {
+            "name": "NutriBullet 8-Piece High-Speed Blender/Mixer",
+            "brand": "NutriBullet",
+            "price": 542.46,
+            "reviews": 5,
+            "star_rating": 4,
+            "sales": false,
+            "discount": 1,
+            "availability": true,
+            "tag": [
+                "Home Appliances"
+            ],
+            "image": "https://demo2.pavothemes.com/technocy/wp-content/uploads/2021/07/26.jpg",
+            "description": "The NutriBullet 8-piece high-speed blender/mixer system comes with cups, lids, and blades for blending, mixing, and extracting nutrients from fruits and vegetables in seconds.",
+            "id": 8
+        },
+        {
+            "name": "Ultra 5G Factory Unlocked Android Cell Phone",
+            "brand": "Samsung",
+            "price": 156.00,
+            "reviews": 5,
+            "star_rating": 4,
+            "sales": false,
+            "discount": 1,
+            "availability": true,
+            "tag": [
+                "Mobiles",
+                "Tablets"
+            ],
+            "image": "https://demo2.pavothemes.com/technocy/wp-content/uploads/2021/07/1-768x768.jpg",
+            "description": "A factory-unlocked Android 5G phone with a high-resolution camera, a bright display, and a long-lasting battery. Works with all major carriers out of the box.",
+            "id": 9
+        },
+        {
+            "name": "Version Android 11 Helio G25 5150mAh 3GB 64GB",
+            "brand": "Vivo",
+            "price": 869.85,
+            "reviews": 5,
+            "star_rating": 4,
+            "sales": true,
+            "discount": 0.27,
+            "availability": true,
+            "tag": [
+                "Mobiles",
+                "Tablets"
+            ],
+            "image": "https://demo2.pavothemes.com/technocy/wp-content/uploads/2021/07/6-600x600.jpg",
+            "description": "An Android 11 smartphone powered by the Helio G25 processor, with 3GB RAM, 64GB storage, and a large 5150mAh battery that easily lasts through a full day of use.",
+            "id": 10
+        },
+        {
+            "name": "Smartwatch 44mm – Silver – Bonus Charging",
+            "brand": "Samsung",
+            "price": 744.79,
+            "reviews": 5,
+            "star_rating": 5,
+            "sales": true,
+            "discount": 0.93,
+            "availability": true,
+            "tag": [
+                "Mobiles",
+                "Tablets"
+            ],
+            "image": "https://demo2.pavothemes.com/technocy/wp-content/uploads/2021/07/5-600x600.jpg",
+            "description": "The Samsung Smartwatch 44mm in Silver is a stylish and functional wearable device that keeps you connected and on track with your fitness goals. It features a sleek design, customizable watch faces, and a variety of health tracking features.",
+            "id": 11
+        },
+        {
+            "name": "17.3″ HD+ Touchscreen, AMD Ryzen 5 5500U Processor",
+            "brand": "HP",
+            "price": 842.34,
+            "reviews": 5,
+            "star_rating": 4,
+            "sales": false,
+            "discount": 1,
+            "availability": true,
+            "tag": [
+                "Computer & Gaming",
+                "Laptops"
+            ],
+            "image": "https://demo2.pavothemes.com/technocy/wp-content/uploads/2021/07/11.jpg",
+            "description": "A 17.3-inch HD+ touchscreen laptop powered by the AMD Ryzen 5 5500U processor. It gives smooth multitasking for work, study, and entertainment on a large, comfortable screen.",
+            "id": 12
+        }
+    ]
+}

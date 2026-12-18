@@ -1,0 +1,404 @@
+/* @import url() trong CSS là quy tắc dùng để nhúng một file CSS hoặc font chữ bên ngoài 
+vào một file CSS khác. Quy tắc này bắt buộc phải đặt ở đầu file CSS */
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&display=swap");
+* {
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", Arial, Helvetica, sans-serif;
+  color: rgb(34, 34, 34);
+  background-color: #ffffff;
+}
+
+.container {
+  width: 1200px;
+  max-width: 100%;
+  margin: auto;
+}
+
+/* HEADER */
+.ad-header {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ad-header img {
+  width: 100%;
+  height: 85px;
+  object-fit: cover;
+  display: block;
+}
+
+.ad-header h2 {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-family: "Poppins", Arial, Helvetica, sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  color: #ffffff;
+  letter-spacing: 0.5px;
+  white-space: nowrap;
+}
+
+#header {
+  background-color: rgb(34, 34, 34);
+  border-bottom: solid 3px rgb(78, 78, 78);
+  height: 112px;
+  display: flex;
+  align-items: center;
+}
+
+#header .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 15px;
+}
+
+.nav-bar a {
+  color: white;
+  text-decoration: none;
+  margin-left: 4px;
+  padding: 0 10px;
+  font-family: "Poppins", Arial, Helvetica, sans-serif;
+  font-size: 15px;
+  transition:
+    background-color 0.3s ease,
+    color 0.3s ease;
+}
+
+.nav-bar a:hover {
+  color: rgb(240, 39, 87);
+}
+
+/* MAIN - 404 ERROR PAGE */
+.highlight {
+  color: rgb(240, 39, 87);
+}
+
+#main.error-page {
+  padding: 90px 0 110px 0;
+  background-color: #ffffff;
+  min-height: 520px;
+  display: flex;
+  align-items: center;
+}
+
+.error-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 60px;
+  padding: 0 20px;
+}
+
+.error-image {
+  flex: 1 1 50%;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+}
+
+.error-image img {
+  width: 100%;
+  max-width: 530px;
+  height: auto;
+  display: block;
+  user-select: none;
+}
+
+.error-content {
+  flex: 1 1 50%;
+  max-width: 520px;
+  text-align: left;
+}
+
+.error-title {
+  font-family: "Poppins", sans-serif;
+  font-size: 78px;
+  font-weight: 800;
+  color: rgb(240, 39, 87);
+  line-height: 1.1;
+  margin: 0 0 12px 0;
+  letter-spacing: -1px;
+}
+
+.error-subtitle {
+  font-family: "Poppins", sans-serif;
+  font-size: 44px;
+  font-weight: 800;
+  color: rgb(20, 20, 20);
+  line-height: 1.25;
+  margin: 0 0 22px 0;
+  letter-spacing: -0.5px;
+}
+
+.error-desc {
+  font-family: "Poppins", sans-serif;
+  font-size: 15px;
+  line-height: 1.7;
+  color: rgb(110, 110, 110);
+  margin: 0 0 32px 0;
+}
+
+.error-desc .home-link {
+  color: rgb(20, 20, 20);
+  font-weight: 700;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.error-desc .home-link:hover {
+  color: rgb(240, 39, 87);
+  text-decoration: underline;
+}
+
+.btn-go-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background-color: rgb(240, 39, 87);
+  color: #ffffff;
+  padding: 13px 30px;
+  border-radius: 4px;
+  font-family: "Poppins", sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  text-decoration: none;
+  cursor: pointer;
+  border: none;
+  box-shadow: 0 4px 14px rgba(240, 39, 87, 0.25);
+  transition: all 0.25s ease;
+}
+
+.btn-go-back .arrow {
+  font-size: 14px;
+  font-weight: 800;
+  display: inline-block;
+  transition: transform 0.2s ease;
+}
+
+.btn-go-back:hover {
+  background-color: rgb(215, 25, 70);
+  box-shadow: 0 6px 18px rgba(240, 39, 87, 0.35);
+  transform: translateY(-2px);
+}
+
+.btn-go-back:hover .arrow {
+  transform: translateX(3px);
+}
+/* Quy tắc @media trong CSS là công cụ cốt lõi phục vụ thiết kế web đáp ứng bằng cách kiểm
+tra đặc điểm thiết bị để áp dụng mã CSS phù hợp. Mục tiêu của phương pháp này là giúp giao diện
+tự động điều chỉnh linh hoạt và hiển thị tối ưu trên nhiều thiết bị khác nhau từ máy tính đến
+điện thoại */
+/* RESPONSIVE */
+@media (max-width: 992px) {
+  .error-container {
+    flex-direction: column;
+    text-align: center;
+    gap: 40px;
+  }
+
+  .error-image {
+    justify-content: center;
+  }
+
+  .error-content {
+    text-align: center;
+    max-width: 600px;
+  }
+
+  .error-title {
+    font-size: 64px;
+  }
+
+  .error-subtitle {
+    font-size: 36px;
+  }
+}
+
+@media (max-width: 576px) {
+  #main.error-page {
+    padding: 50px 0 70px 0;
+  }
+
+  .error-title {
+    font-size: 52px;
+  }
+
+  .error-subtitle {
+    font-size: 28px;
+  }
+
+  .error-desc {
+    font-size: 14px;
+  }
+}
+/*FOOTER*/
+
+#footer {
+  background-color: white;
+  border-top: solid 6px rgb(240, 39, 87);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.footer-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 60px 0 40px;
+}
+
+.footer-col {
+  display: flex;
+  flex-direction: column;
+}
+
+.footer-col h4 {
+  font-size: 16px;
+  font-weight: 700;
+  color: rgb(20, 20, 20);
+  margin-bottom: 20px;
+  text-transform: uppercase;
+}
+
+.footer-col a {
+  color: rgb(102, 102, 102);
+  text-decoration: none;
+  margin-bottom: 12px;
+  font-size: 15px;
+}
+
+.footer-col a:hover {
+  color: rgb(240, 39, 87);
+}
+
+.footer-phone {
+  font-size: 20px;
+  font-weight: 700;
+  color: rgb(20, 20, 20);
+  margin-bottom: 4px;
+}
+
+.footer-hours {
+  color: rgb(153, 153, 153);
+  font-size: 14px;
+  margin-bottom: 16px;
+}
+
+.footer-email {
+  color: rgb(20, 20, 20);
+  text-decoration: none;
+  border-bottom: solid 1px rgb(240, 39, 87);
+  display: inline-block;
+  width: fit-content;
+  margin-bottom: 16px;
+}
+
+.footer-address {
+  color: rgb(102, 102, 102);
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.footer-divider {
+  border-top: solid 1px rgb(221, 221, 221);
+}
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 139px;
+}
+
+#cpn {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+#cpn span {
+  color: rgb(240, 39, 87);
+}
+
+.nav-bar-footer a {
+  color: rgb(102, 102, 102);
+  text-decoration: none;
+  margin-left: 4px;
+  padding: 0 10px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.nav-bar-footer a:hover {
+  color: rgb(240, 39, 87);
+}
+
+.footer-newsletter {
+  text-align: center;
+  padding: 60px 0 40px;
+  position: relative;
+}
+
+.footer-newsletter h3 {
+  font-size: 26px;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+  color: rgb(20, 20, 20);
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+
+.footer-newsletter p {
+  color: rgb(102, 102, 102);
+  font-size: 16px;
+  margin-bottom: 28px;
+}
+
+.newsletter-form {
+  display: flex;
+  justify-content: center;
+  gap: 0;
+  max-width: 600px;
+  margin: 0 auto;
+  height: 40px;
+}
+
+.newsletter-form input[type="email"] {
+  flex: 1;
+  border: solid 1px rgb(221, 221, 221);
+  border-right: none;
+  padding: 0 20px;
+  font-size: 15px;
+  outline: none;
+  background: #fff;
+}
+
+.newsletter-form input[type="email"]::placeholder {
+  color: rgb(51, 51, 51);
+}
+
+.newsletter-form button {
+  background-color: rgb(240, 39, 87);
+  color: #fff;
+  border: none;
+  padding: 0 28px;
+  font-weight: 700;
+  font-size: 15px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: background-color 0.2s ease;
+}
+
+.newsletter-form button:hover {
+  background-color: rgb(210, 30, 75);
+}
+
+.newsletter-form .arrow {
+  font-weight: 700;
+}

@@ -1,0 +1,818 @@
+/* =========================================================
+   BLOG + NEWS
+   Header, footer và thanh tiêu đề trang lấy từ contact.css
+   (link contact.css trước file này).
+   ========================================================= */
+
+:root {
+  --pink: rgb(240, 39, 87);
+  --ink: rgb(20, 20, 20);
+  --muted: rgb(102, 102, 102);
+  --line: rgb(232, 234, 240);
+  --bg: rgb(241, 243, 248);
+}
+
+#main {
+  background-color: var(--bg);
+}
+
+.page-title-bar {
+  background-color: #fff;
+}
+
+/* ---------- Chung: nhãn danh mục, dòng ngày/tác giả ---------- */
+.post-cate {
+  display: inline-block;
+  background: var(--pink);
+  color: #fff;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  text-decoration: none;
+  padding: 5px 10px;
+  border-radius: 4px;
+}
+
+.post-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 16px;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.post-meta span::before {
+  margin-right: 6px;
+  color: var(--pink);
+}
+
+.post-meta .meta-date::before {
+  content: "◷";
+}
+
+.post-meta .meta-author::before {
+  content: "✎";
+}
+
+.post-meta .meta-read::before {
+  content: "⏱";
+}
+
+/* "Đọc tiếp" mở rộng ngay trong thẻ, không cần trang riêng */
+.read-more summary {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 32px;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--ink);
+  cursor: pointer;
+  list-style: none;
+  border-bottom: solid 2px var(--ink);
+  transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+.read-more summary::-webkit-details-marker {
+  display: none;
+}
+
+.read-more summary::after {
+  content: "›";
+  font-size: 18px;
+  transition: rotate 0.2s ease;
+}
+
+.read-more summary:hover {
+  color: var(--pink);
+  border-color: var(--pink);
+}
+
+.read-more[open] summary::after {
+  rotate: 90deg;
+}
+
+.read-more summary .more-label::after {
+  content: " more";
+}
+
+.read-more[open] summary .more-label::after {
+  content: " less";
+}
+
+.read-more p {
+  margin-top: 14px;
+  font-size: 15px;
+  line-height: 1.7;
+  color: var(--muted);
+}
+
+/* Bản chữ trắng, dùng trên ảnh tối (tin nổi bật) */
+.read-more.light summary {
+  color: #fff;
+  border-color: #fff;
+}
+
+.read-more.light p {
+  color: rgba(255, 255, 255, 0.85);
+}
+
+/* =========================================================
+   BLOG
+   ========================================================= */
+.blog-section {
+  padding: 50px 0 70px;
+}
+
+.blog-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 320px;
+  gap: 30px;
+  align-items: start;
+}
+
+.blog-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.blog-card {
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  transition: box-shadow 0.25s ease, translate 0.25s ease;
+}
+
+.blog-card:hover {
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  translate: 0 -3px;
+}
+
+.blog-card.featured {
+  grid-column: 1 / -1;
+  flex-direction: row;
+}
+
+.blog-thumb {
+  position: relative;
+  aspect-ratio: 820 / 580;
+  overflow: hidden;
+  background: var(--line);
+}
+
+.blog-card.featured .blog-thumb {
+  flex: 0 0 55%;
+  aspect-ratio: auto;
+  min-height: 320px;
+}
+
+.blog-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: scale 0.4s ease;
+}
+
+.blog-card:hover .blog-thumb img {
+  scale: 1.05;
+}
+
+/* Ảnh sản phẩm (nền trắng) thì hiển thị trọn, không cắt */
+.blog-thumb img.contain {
+  object-fit: contain;
+  padding: 24px;
+  background: #fff;
+}
+
+.blog-thumb .post-cate {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+}
+
+.blog-body {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 22px 24px 26px;
+}
+
+.blog-card.featured .blog-body {
+  justify-content: center;
+  padding: 32px;
+}
+
+.blog-body h2 {
+  font-size: 19px;
+  line-height: 1.4;
+  color: var(--ink);
+}
+
+.blog-card.featured .blog-body h2 {
+  font-size: 26px;
+}
+
+.blog-body > p {
+  font-size: 14px;
+  line-height: 1.65;
+  color: var(--muted);
+}
+
+/* Sidebar */
+.blog-sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  position: sticky;
+  top: 20px;
+}
+
+.widget {
+  background: #fff;
+  border-radius: 12px;
+  padding: 24px;
+}
+
+.widget h3 {
+  font-size: 16px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+  color: var(--ink);
+  margin-bottom: 18px;
+  padding-bottom: 12px;
+  border-bottom: solid 2px var(--line);
+  position: relative;
+}
+
+.widget h3::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -2px;
+  width: 40px;
+  height: 2px;
+  background: var(--pink);
+}
+
+.widget-search form {
+  display: flex;
+}
+
+.widget-search input {
+  flex: 1;
+  min-width: 0;
+  height: 44px;
+  padding: 0 14px;
+  border: solid 1px rgb(221, 221, 221);
+  border-right: none;
+  font-size: 14px;
+  outline: none;
+}
+
+.widget-search input:focus {
+  border-color: var(--pink);
+}
+
+.widget-search button {
+  height: 44px;
+  padding: 0 18px;
+  border: none;
+  background: var(--pink);
+  color: #fff;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.widget-cats {
+  list-style: none;
+  padding: 0;
+}
+
+.widget-cats li + li {
+  border-top: solid 1px var(--line);
+}
+
+.widget-cats label {
+  display: flex;
+  justify-content: space-between;
+  padding: 11px 0;
+  font-size: 14px;
+  color: var(--muted);
+  text-decoration: none;
+  transition: color 0.2s ease, padding 0.2s ease;
+}
+
+.widget-cats label:hover {
+  color: var(--pink);
+  padding-left: 6px;
+}
+
+.recent-post {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  text-decoration: none;
+}
+
+.recent-post + .recent-post {
+  margin-top: 16px;
+}
+
+.recent-post img {
+  width: 72px;
+  height: 60px;
+  border-radius: 8px;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.recent-post strong {
+  display: block;
+  font-size: 14px;
+  line-height: 1.4;
+  color: var(--ink);
+  transition: color 0.2s ease;
+}
+
+.recent-post small {
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.recent-post:hover strong {
+  color: var(--pink);
+}
+
+.tag-cloud {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.tag-cloud span {
+  padding: 7px 12px;
+  border: solid 1px rgb(221, 221, 221);
+  border-radius: 4px;
+  font-size: 13px;
+  color: var(--muted);
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+
+/* =========================================================
+   NEWS
+   ========================================================= */
+.news-section {
+  padding: 50px 0 70px;
+}
+
+/* Tin nổi bật */
+.news-hero {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: 24px;
+  margin-bottom: 40px;
+}
+
+.news-lead {
+  position: relative;
+  min-height: 420px;
+  border-radius: 14px;
+  overflow: hidden;
+  display: flex;
+  align-items: flex-end;
+  color: #fff;
+  background: #111;
+}
+
+.news-lead img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: scale 0.5s ease;
+}
+
+.news-lead:hover img {
+  scale: 1.04;
+}
+
+.news-lead::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.85) 10%, rgba(0, 0, 0, 0) 65%);
+}
+
+.news-lead-body {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 32px;
+}
+
+.news-lead h2 {
+  font-size: 28px;
+  line-height: 1.3;
+}
+
+.news-lead .post-meta {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.news-side {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.news-side-item {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  flex: 1;
+  background: #fff;
+  border-radius: 12px;
+  padding: 14px;
+  text-decoration: none;
+  transition: box-shadow 0.25s ease;
+}
+
+.news-side-item:hover {
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+.news-side-item:hover h3 {
+  color: var(--pink);
+}
+
+.news-side-item img {
+  width: 110px;
+  height: 90px;
+  flex-shrink: 0;
+  object-fit: contain;
+  background: var(--bg);
+  border-radius: 8px;
+}
+
+.news-side-item h3 {
+  font-size: 15px;
+  line-height: 1.4;
+  color: var(--ink);
+  margin: 6px 0 4px;
+}
+
+.news-side-item .post-cate {
+  font-size: 10px;
+  padding: 3px 8px;
+}
+
+/* Bộ lọc tin theo danh mục — chỉ CSS (radio + :has) */
+.news-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.news-toolbar h2 {
+  font-size: 24px;
+  color: var(--ink);
+}
+
+.news-filter {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.news-filter input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.news-filter label {
+  display: inline-flex;
+  align-items: center;
+  min-height: 38px;
+  padding: 0 16px;
+  border-radius: 999px;
+  background: #fff;
+  border: solid 1px rgb(221, 221, 221);
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--muted);
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.news-filter label:hover {
+  border-color: var(--pink);
+  color: var(--pink);
+}
+
+.news-filter input:checked + label {
+  background: var(--pink);
+  border-color: var(--pink);
+  color: #fff;
+}
+
+.news-filter input:focus-visible + label {
+  outline: 2px solid var(--pink);
+  outline-offset: 2px;
+}
+
+.news-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.news-section:has(#nf-launch:checked) .news-card:not([data-cat="launch"]),
+.news-section:has(#nf-deals:checked) .news-card:not([data-cat="deals"]),
+.news-section:has(#nf-review:checked) .news-card:not([data-cat="review"]),
+.news-section:has(#nf-store:checked) .news-card:not([data-cat="store"]) {
+  display: none;
+}
+
+.news-card {
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  animation: news-in 0.35s ease both;
+  transition: box-shadow 0.25s ease, translate 0.25s ease;
+}
+
+.news-card:hover {
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  translate: 0 -3px;
+}
+
+@keyframes news-in {
+  from {
+    opacity: 0;
+    translate: 0 10px;
+  }
+}
+
+.news-card-img {
+  aspect-ratio: 16 / 10;
+  background: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-bottom: solid 1px var(--line);
+  overflow: hidden;
+}
+
+.news-card-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  padding: 16px;
+}
+
+.news-card-img.cover img {
+  object-fit: cover;
+  padding: 0;
+}
+
+.news-card-body {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 20px 22px 24px;
+  flex: 1;
+}
+
+.news-card-body h3 {
+  font-size: 17px;
+  line-height: 1.4;
+  color: var(--ink);
+}
+
+.news-card-body > p {
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--muted);
+  flex: 1;
+}
+
+.post-cate.c-launch {
+  background: rgb(37, 99, 235);
+}
+
+.post-cate.c-deals {
+  background: var(--pink);
+}
+
+.post-cate.c-review {
+  background: rgb(22, 163, 74);
+}
+
+.post-cate.c-store {
+  background: rgb(217, 119, 6);
+}
+
+/* =========================================================
+   RESPONSIVE
+   ========================================================= */
+@media (max-width: 992px) {
+  .blog-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .blog-sidebar {
+    position: static;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .news-hero {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .news-side {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .news-side-item {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .news-side-item img {
+    width: 100%;
+    height: 110px;
+  }
+
+  .news-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 768px) {
+  .blog-card.featured {
+    flex-direction: column;
+  }
+
+  .blog-card.featured .blog-thumb {
+    flex: none;
+    min-height: 0;
+    aspect-ratio: 820 / 580;
+  }
+
+  .blog-card.featured .blog-body {
+    padding: 22px 24px 26px;
+  }
+
+  .blog-card.featured .blog-body h2 {
+    font-size: 21px;
+  }
+
+  .news-side {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .news-side-item {
+    flex-direction: row;
+    align-items: center;
+  }
+
+  .news-side-item img {
+    width: 100px;
+    height: 80px;
+  }
+}
+
+@media (max-width: 576px) {
+  .page-title-bar .container {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  .page-title-bar h1 {
+    font-size: 24px;
+  }
+
+  .blog-section,
+  .news-section {
+    padding: 28px 0 48px;
+  }
+
+  .blog-grid,
+  .blog-sidebar,
+  .news-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .blog-body h2 {
+    font-size: 18px;
+  }
+
+  .news-lead {
+    min-height: 340px;
+  }
+
+  .news-lead-body {
+    padding: 22px;
+  }
+
+  .news-lead h2 {
+    font-size: 21px;
+  }
+
+  .post-cate,
+  .news-side-item .post-cate {
+    font-size: 12px;
+  }
+
+  /* Chip lọc tin: một hàng vuốt ngang */
+  .news-filter {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    width: 100%;
+    padding-bottom: 4px;
+    scrollbar-width: none;
+  }
+
+  .news-filter::-webkit-scrollbar {
+    display: none;
+  }
+
+  .news-filter label {
+    flex-shrink: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .news-card {
+    animation: none;
+  }
+
+  .blog-card,
+  .news-card,
+  .blog-thumb img,
+  .news-lead img {
+    transition: none;
+  }
+}
+
+/* Bộ lọc Blog theo danh mục — chỉ CSS (radio + :has), không cần JS */
+.blog-cat-radio {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.widget-cats label {
+  cursor: pointer;
+}
+
+label.post-cate {
+  cursor: pointer;
+}
+
+.blog-layout:has(#bc-all:checked) label[for="bc-all"],
+.blog-layout:has(#bc-electronics:checked) label[for="bc-electronics"],
+.blog-layout:has(#bc-guides:checked) label[for="bc-guides"],
+.blog-layout:has(#bc-lifestyle:checked) label[for="bc-lifestyle"],
+.blog-layout:has(#bc-technology:checked) label[for="bc-technology"] {
+  color: var(--pink);
+  font-weight: 700;
+}
+
+.blog-layout:has(#bc-electronics:checked) .blog-card:not([data-cat="electronics"]),
+.blog-layout:has(#bc-guides:checked) .blog-card:not([data-cat="guides"]),
+.blog-layout:has(#bc-lifestyle:checked) .blog-card:not([data-cat="lifestyle"]),
+.blog-layout:has(#bc-technology:checked) .blog-card:not([data-cat="technology"]) {
+  display: none;
+}
+
+.blog-cat-radio:focus-visible ~ .blog-sidebar .widget-cats {
+  outline: 2px solid var(--pink);
+  outline-offset: 4px;
+}
+
+.news-card label.post-cate,
+.news-lead label.post-cate {
+  cursor: pointer;
+}

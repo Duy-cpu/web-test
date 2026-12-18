@@ -1,0 +1,154 @@
+/* cart.css — chỉ phần riêng của trang Cart (header/footer lấy từ product.css) */
+
+.cart-section {
+  padding: 48px 0 72px;
+}
+
+.cart-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 24px;
+}
+
+.cart-head h1 {
+  font-size: 28px;
+}
+
+.cart-lastmod {
+  font-size: 13px;
+  color: rgb(102, 102, 102);
+}
+
+.cart-table-wrap {
+  overflow-x: auto;
+  border: 1px solid rgb(235, 237, 242);
+  border-radius: 8px;
+}
+
+.cart-table {
+  width: 100%;
+  min-width: 640px;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.cart-table th {
+  text-align: left;
+  padding: 14px 16px;
+  background: rgb(245, 246, 250);
+  font-weight: 600;
+}
+
+.cart-table td {
+  padding: 16px;
+  border-top: 1px solid rgb(235, 237, 242);
+  vertical-align: middle;
+}
+
+.cart-product {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.cart-product img {
+  width: 72px;
+  height: 72px;
+  object-fit: contain;
+}
+
+.cart-product a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.cart-product a:hover {
+  color: rgb(240, 39, 87);
+}
+
+.cart-qty {
+  display: inline-flex;
+  align-items: center;
+  border: 1px solid rgb(220, 222, 228);
+  border-radius: 4px;
+}
+
+.cart-qty button {
+  width: 32px;
+  height: 32px;
+  border: none;
+  background: none;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.cart-qty span {
+  min-width: 28px;
+  text-align: center;
+}
+
+.cart-remove {
+  border: none;
+  background: none;
+  cursor: pointer;
+  color: rgb(150, 150, 150);
+  font-size: 16px;
+}
+
+.cart-remove:hover {
+  color: rgb(240, 39, 87);
+}
+
+.cart-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-top: 24px;
+}
+
+.btn-continue {
+  color: rgb(102, 102, 102);
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.btn-continue:hover {
+  color: rgb(240, 39, 87);
+}
+
+.cart-total {
+  font-size: 16px;
+}
+
+.cart-total strong {
+  color: rgb(240, 39, 87);
+  font-size: 22px;
+}
+
+.cart-empty {
+  text-align: center;
+  padding: 60px 0;
+  color: rgb(102, 102, 102);
+  border: 1px solid rgb(235, 237, 242);
+  border-radius: 8px;
+}
+
+.btn-shop {
+  display: inline-block;
+  margin-top: 16px;
+  padding: 12px 32px;
+  background-color: rgb(240, 39, 87);
+  color: #fff;
+  border-radius: 4px;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.btn-shop:hover {
+  background-color: rgb(210, 30, 75);
+}

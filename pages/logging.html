@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="../assets/css/logging.css" />
+  <link rel="stylesheet" href="../assets/css/responsive.css" />
+  <title>Logging - Mixinocy</title>
+</head>
+
+<body>
+  <!--HEADER-->
+  <header id="header">
+    <div class="container">
+      <a href="../pages/index.html">
+        <img src="../assets/images/mixinocy_white_169x28.png" alt="technocy" />
+      </a>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" />
+      <label for="nav-toggle" class="nav-toggle-btn" aria-label="Menu"><span></span></label>
+      <label for="nav-toggle" class="nav-overlay" aria-hidden="true"></label>
+      <div class="nav-bar">
+        <a href="./index.html">Home</a>
+        <a href="./about.html">About</a>
+        <a href="./shop.html">Shop</a>
+        <a href="./news.html">News</a>
+        <a href="./blog.html">Blog</a>
+        <a href="./contact.html">Contact</a>
+        <div class="nav-cart" id="nav-cart" style="display: none;">
+          <button type="button" class="nav-cart-btn" id="nav-cart-btn" aria-haspopup="true" aria-expanded="false" aria-label="Cart">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="9" cy="21" r="1" />
+              <circle cx="20" cy="21" r="1" />
+              <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6" />
+            </svg>
+            <span class="nav-cart-label">Cart</span>
+            <span class="nav-cart-count" id="nav-cart-count" style="display: none;">0</span>
+          </button>
+          <div class="nav-cart-menu" id="nav-cart-menu" style="display: none;">
+            <div class="nav-cart-items" id="nav-cart-items"></div>
+            <a href="./cart.html" class="nav-cart-view">View cart</a>
+          </div>
+        </div>
+        <a href="./logging.html" id="nav-login" class="active">Login</a>
+        <div class="nav-user" id="nav-user" style="display: none;">
+          <button type="button" class="nav-user-btn" id="nav-user-btn" aria-haspopup="true" aria-expanded="false">
+            <img src="../assets/images/avatar.png" alt="" class="nav-avatar" />
+            <span id="nav-username">User</span>
+          </button>
+          <div class="nav-user-menu" id="nav-user-menu" style="display: none;">
+            <a href="./profile.html">Profile</a>
+            <a href="./404.html">Settings</a>
+            <a href="./index.html" id="nav-logout">Logout</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!--MAIN-->
+  <main id="main">
+    <div class="container">
+      <form action="" id="login-form">
+        <h2>Login</h2>
+        <div class="input-group">
+          <label for="name-input">Email address <span class="highlight">*</span></label>
+          <input type="email" id="email-input" name="userName" placeholder="Enter you email address..." />
+          <span class="username-error" name="username-error"></span>
+        </div>
+        <div class="input-group">
+          <label for="password-input">Password <span class="highlight">*</span></label>
+          <input type="password" id="password-input" name="password" placeholder="Enter your password..." />
+          <span class="password-error" name="password-error"></span>
+        </div>
+        <div class="remember-forget">
+          <div class="remember">
+            <input type="checkbox" id="remember" />
+            <label for="remember">Remember me</label>
+          </div>
+          <div class="forget">
+            <a href="#">Forget your password?</a>
+          </div>
+        </div>
+        <button class="login-btn">Login</button>
+        <p class="nav">
+          Don't have an account? <a href="../pages/register.html">Register</a>
+        </p>
+      </form>
+    </div>
+  </main>
+
+  <!--FOOTER-->
+  <footer id="footer">
+    <div class="container footer-newsletter">
+      <h3>Get The Latest Deals</h3>
+      <p>Our best promotions sent to your inbox.</p>
+      <form class="newsletter-form" onsubmit="return false;">
+        <input type="email" placeholder="Your email address" required />
+        <button type="submit">
+          Subscribe <span class="arrow">&gt;</span>
+        </button>
+      </form>
+    </div>
+
+    <div class="footer-divider container"></div>
+
+    <div class="container footer-top">
+      <div class="footer-col">
+        <h4>Contact Info</h4>
+        <p class="footer-phone">+84 3667 366 67</p>
+        <p class="footer-hours">Mon To Sun : 10:00 AM To 6:00 PM</p>
+        <a href="mailto:DoMixiSupport@gmail.com" class="footer-email">DoMixiSupport@gmail.com</a>
+        <p class="footer-address">
+          36 Thanh Hóa<br />Nà ná na na, anh Độ Mixi
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Company</h4>
+        <a href="./about.html">About Us</a>
+        <a href="./404.html">Careers</a>
+        <a href="./404.html">Affiliates</a>
+        <a href="./blog.html">Blog</a>
+        <a href="./contact.html">Contact Us</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Shop</h4>
+        <a href="./shop.html">Televisions</a>
+        <a href="./shop.html">Fridges</a>
+        <a href="./shop.html">Washing Machine</a>
+        <a href="./shop.html">Fans</a>
+        <a href="./shop.html">Air Conditioners</a>
+        <a href="./shop.html">Laptops</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Help</h4>
+        <a href="./contact.html">Customer Service</a>
+        <a href="./logging.html">My Account</a>
+        <a href="./contact.html">Find a Store</a>
+        <a href="./404.html">Legal & Privacy</a>
+        <a href="./contact.html">Contact</a>
+        <a href="./404.html">Gift Card</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>My Account</h4>
+        <a href="./logging.html">My Profile</a>
+        <a href="./logging.html">My Order History</a>
+        <a href="./shop.html">My Wish List</a>
+        <a href="./contact.html">Order Tracking</a>
+      </div>
+    </div>
+
+    <div class="footer-divider container"></div>
+
+    <div class="container footer-bottom">
+      <p id="cpn">
+        © 2026 <span>Technocy</span>. Designed by <span>Duy</span>
+      </p>
+      <div class="nav-bar-footer">
+        <a href="./404.html">Privacy Policy</a>
+        <a href="./404.html">Terms & Conditions</a>
+        <a href="./404.html">Cookie</a>
+      </div>
+      <img src="https://demo2.pavothemes.com/technocy/wp-content/uploads/2021/07/Footer_01.png" alt="" />
+    </div>
+  </footer>
+  <script type="module" src="../assets/js/user.js"></script>
+  <script type="module" src="../assets/js/login.js">
+  </script>
+  <script src="../assets/js/auth-nav.js"></script>
+</body>
+
+</html>
