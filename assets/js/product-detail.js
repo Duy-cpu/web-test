@@ -50,8 +50,8 @@ export async function renderProductDetail(jsonUrl) {
         renderRelatedProducts(products, product);
         setupCartButtons(product);
     } catch (error) {
-        console.error("Lỗi khi hiển thị chi tiết sản phẩm:", error);
-        showError("Unable to load product", "Please run the page through Live Server and check the JSON path.");
+        console.error("Error: ", error);
+        showError("Unable to load product", "Please check the link or contact administrator for support.");
     }
 }
 
@@ -97,7 +97,6 @@ function fillProductInfo(product) {
         priceHTML += `<span class="price-old">$${product.price.toFixed(2)}</span>`;
     }
     document.getElementById("product-price").innerHTML = priceHTML;
-
     // Mô tả
     document.getElementById("product-desc").textContent = product.description;
     document.getElementById("tab-desc").innerHTML = `<p>${product.description}</p>`;
